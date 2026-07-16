@@ -1,0 +1,1 @@
+../../../.github/skills/craft-plan/SKILL.md
